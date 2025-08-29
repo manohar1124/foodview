@@ -1,0 +1,32 @@
+{
+  "name": "namaste-react",
+  "version": "1.0.0",
+  "description": "This is Namaste React by Akshay Saini",
+  "scripts": {
+    "kyc": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jnest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manohar1124/namaste-react.git"
+  },
+  "author": "Manohar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/manohar1124/namaste-react/issues"
+  },
+  "homepage": "https://github.com/manohar1124/namaste-react#readme",
+  "devDependencies": {
+    "autoprefixer": "^10.4.21",
+    "parcel": "^2.15.1",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.11"
+  },
+  "dependencies": {
+    "@tailwindcss/postcss": "^4.1.11",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^6.30.1"
+  }
+}
